@@ -1,0 +1,18 @@
+# Système et éditeurs
+.DS_Store
+.idea/
+.vscode/
+
+# Dépendances et builds
+node_modules/
+dist/
+build/
+.dart_tool/
+
+# Secrets (clé privée, URL RPC...) : ne jamais les committer
+.env
+.env.*
+!.env.example
+
+# Énoncé du professeur
+Sujet crypto.pdf
